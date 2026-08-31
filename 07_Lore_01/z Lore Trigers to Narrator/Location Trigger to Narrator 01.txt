@@ -1,0 +1,1 @@
+<text> Current_Location: [City:New_York] <syn>: место действие, город, где мы сейчас находимся </syn>
