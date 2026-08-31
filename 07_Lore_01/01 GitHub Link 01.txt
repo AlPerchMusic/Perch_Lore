@@ -1,4 +1,4 @@
-https://raw.githubusercontent.com/AlPerchMusic/Perch_Lore/main/07%20Lore%2001/03_Interior_Bedrooms/Adult_Man_Bedroom%2001.txt
+https://raw.githubusercontent.com/AlPerchMusic/Perch_Lore/refs/heads/main/07_Lore_01/03_Interior_Bedrooms/Blue_Girl_Bedroom%2001.txt
 
-https://raw.githubusercontent.com/AlPerchMusic/Perch_Lore/main/07%20Lore%2001/
+https://raw.githubusercontent.com/AlPerchMusic/Perch_Lore/refs/heads/main/07_Lore_01
 
